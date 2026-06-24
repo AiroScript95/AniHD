@@ -37,6 +37,7 @@ Animes - HD/
 │   ├── info.json
 │   ├── capa.jpg
 │   ├── Temporada 1/
+│   ├── capa.jpg
 │   │   ├── EP01.mp4
 │   │   └── EP02.mp4
 │   └── Temporada 2/
@@ -48,8 +49,10 @@ Animes - HD/
 └── Filmes/               ← pasta de categoria
     ├── info.json
     ├── Filme A/
+    │   ├── capa.jpg
     │   └── filme.mp4
     └── Filme B/
+        ├── capa.jpg
         └── filme.mp4
 ```
 
