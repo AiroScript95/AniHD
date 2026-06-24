@@ -246,13 +246,19 @@ O script percorre todos os vídeos, salta os que já têm thumbnail e mostra o p
 As thumbs são guardadas em `thumbs/` e servidas estaticamente pelo servidor.
 
 ## 📸 Screenshots
-
+### Home
 ![Home](docs/screenshot1.png)
+### Catalogo
 ![Catálogo](docs/screenshot2.png)
+### Pesquisa
 ![Pesquisa](docs/screenshot3.png)
+### Lançamento
 ![Lançamentos](docs/screenshot4.png)
+### Player
 ![Player](docs/screenshot5.png)
+### Anime
 ![Anime](docs/screenshot6.png)
+### Sem armazenamento
 ![Sem armazenamento](docs/screenshot7.png)
 
 ## 📜 Licença
