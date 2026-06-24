@@ -156,7 +156,7 @@ cd Anihd
 npm install
 
 # Gera as thumbnails (primeira vez ou quando adicionas conteúdo)
-npm run thumb
+npm run th
 
 # Inicia com PM2
 npm start
