@@ -1,0 +1,39 @@
+{
+  "name": "project--anihd",
+  "version": "1.0.2",
+  "description": "Servidor de streaming de animes em rede local",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon --env-file .env server.js",
+    "start": "pm2 start ecosystem.config.cjs",
+    "stop": "pm2 stop anihd",
+    "rst": "pm2 restart anihd",
+    "logs": "pm2 logs anihd",
+    "th": "node gerar-thumbs.js",
+    "dg": "node debug_seasons.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "Streaming",
+    "Anime",
+    "Local"
+  ],
+
+  "author": "AiroScript95",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "sharp": "^0.34.5",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^6.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

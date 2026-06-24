@@ -1,0 +1,6 @@
+node_modules/
+thumbs/
+banners/*
+!banners/.gitkeep
+.env
+config.json
