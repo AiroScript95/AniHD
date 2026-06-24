@@ -37,7 +37,7 @@ Animes - HD/
 │   ├── info.json
 │   ├── capa.jpg
 │   ├── Temporada 1/
-│   ├── capa.jpg
+│   |   ├── capa.jpg
 │   │   ├── EP01.mp4
 │   │   └── EP02.mp4
 │   └── Temporada 2/
